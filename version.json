@@ -1,10 +1,17 @@
 {
-  "versionCode": 58,
-  "versionName": "1.57",
+  "versionCode": 59,
+  "versionName": "1.58",
   "apkUrl": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/app-debug.apk",
-  "apkSha256": "9ca540595ad6539058c1a5aba6a2011c6f3666d522d0878c193e940f4a0e1a10",
-  "releaseNotes": "• Event Registration: Social follow verification and proof screenshot upload flow\n• Scrim & Team Management: Real-time slot management, roster prep and tournament sync\n• In-App Delta Updater: Fast ~1.3MB binary delta update via rw_delta",
+  "apkSha256": "5f819a97c06f6f6bf214abe1efca3a925231026492377007a8f87c35d7be3401",
+  "releaseNotes": "• Tournament & Event Sync: Improved MongoDB/API hydration, nonce security, and auto-sync smoothness\n• Follow Proof & UI Performance: Refined follow verification steps, smoother scrolling, and stable row updates\n• In-App Delta Updater: Fast ~1.7MB binary delta update via rw_delta",
   "patches": [
+    {
+      "fromSha256": "9ca540595ad6539058c1a5aba6a2011c6f3666d522d0878c193e940f4a0e1a10",
+      "toSha256": "5f819a97c06f6f6bf214abe1efca3a925231026492377007a8f87c35d7be3401",
+      "sha256": "421517c55aac4e577c7bb93917f0c332bbda2722d95f721c2287c3f4bf6e42e3",
+      "size": 1742147,
+      "url": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/patches/update_58_to_59.patch"
+    },
     {
       "fromSha256": "6279f265ef9c786e638657a7c59bdd2e0288917aa3d62002314b026763071ecf",
       "toSha256": "9ca540595ad6539058c1a5aba6a2011c6f3666d522d0878c193e940f4a0e1a10",
@@ -17,7 +24,7 @@
       "toSha256": "6279f265ef9c786e638657a7c59bdd2e0288917aa3d62002314b026763071ecf",
       "sha256": "7acbe5606f144099250dff5804a0ed160a36e9562f290fc8ae09c7395fa667e5",
       "size": 1529326,
-      "url": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/patches/update_56_to_57.patch"
+      "url": "https://raw.githubusercontent.com/Capular/redwinndesports-main-public/main/patches/update_56_to_57.patch"
     },
     {
       "fromSha256": "32ed103c7da113b8fa7a80dd4dafa2ca0ecacee34ddeac6cdfe2f029807fc764",
