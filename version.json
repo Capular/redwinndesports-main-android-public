@@ -1,10 +1,17 @@
 {
-  "versionCode": 60,
-  "versionName": "1.59",
-  "apkUrl": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/app-debug.apk",
-  "apkSha256": "3e71da19a00689f81590bf4a519cd16a0a2db5d7c43ab3732007d4c456d8ccfc",
-  "releaseNotes": "• Performance & UI: Smoother scrolling, shared transitions, event posters, and in-app PerfLog diagnostics\n• Sync & Event Detail: Improved AutoSync, SlotBoardCard, and event detail layout polish\n• In-App Delta Updater: Fast ~1.6MB binary delta update via rw_delta",
+  "versionCode": 61,
+  "versionName": "1.60",
+  "apkUrl": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/app-release.apk",
+  "apkSha256": "8519d1ba3e682addeb7e00d62fe624b406eef0aeea09e1d601544ab535f62a8e",
+  "releaseNotes": "• Production Release Build: R8-optimized 11.5MB release binary (~65% smaller) with profileable release tracing\n• Performance & UI: Smoother shared transitions, SlotBoardCard, EventDetailLayout, and PerfLog refresh-rate tracking\n• In-App Delta Updater: Seamless binary delta migration via rw_delta",
   "patches": [
+    {
+      "fromSha256": "3e71da19a00689f81590bf4a519cd16a0a2db5d7c43ab3732007d4c456d8ccfc",
+      "toSha256": "8519d1ba3e682addeb7e00d62fe624b406eef0aeea09e1d601544ab535f62a8e",
+      "sha256": "27da541c284294d60b3948fa096ba6c264b7ed5a992bebb5705bf21575c5d609",
+      "size": 7130754,
+      "url": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/patches/update_60_to_61.patch"
+    },
     {
       "fromSha256": "5f819a97c06f6f6bf214abe1efca3a925231026492377007a8f87c35d7be3401",
       "toSha256": "3e71da19a00689f81590bf4a519cd16a0a2db5d7c43ab3732007d4c456d8ccfc",
