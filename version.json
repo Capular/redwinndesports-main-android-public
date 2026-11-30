@@ -1,10 +1,17 @@
 {
-  "versionCode": 57,
-  "versionName": "1.56",
+  "versionCode": 58,
+  "versionName": "1.57",
   "apkUrl": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/app-debug.apk",
-  "apkSha256": "6279f265ef9c786e638657a7c59bdd2e0288917aa3d62002314b026763071ecf",
-  "releaseNotes": "• Scrim Rooms Architecture: Real-time room slot tracking, live player counts, and enhanced scrim card previews\n• UI Polish: Refined template cards and event transitions\n• In-App Delta Updater: Fast ~1.5MB binary delta update via rw_delta",
+  "apkSha256": "9ca540595ad6539058c1a5aba6a2011c6f3666d522d0878c193e940f4a0e1a10",
+  "releaseNotes": "• Event Registration: Social follow verification and proof screenshot upload flow\n• Scrim & Team Management: Real-time slot management, roster prep and tournament sync\n• In-App Delta Updater: Fast ~1.3MB binary delta update via rw_delta",
   "patches": [
+    {
+      "fromSha256": "6279f265ef9c786e638657a7c59bdd2e0288917aa3d62002314b026763071ecf",
+      "toSha256": "9ca540595ad6539058c1a5aba6a2011c6f3666d522d0878c193e940f4a0e1a10",
+      "sha256": "b5466de914628ea68302df5f4f79d3604178e750c2889062771f71e8ee88c296",
+      "size": 1295596,
+      "url": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/patches/update_57_to_58.patch"
+    },
     {
       "fromSha256": "89cdca7811185862e6e75307a956f3da764f8761d1e48dc8ff38442cecb1a046",
       "toSha256": "6279f265ef9c786e638657a7c59bdd2e0288917aa3d62002314b026763071ecf",
