@@ -1,10 +1,17 @@
 {
-  "versionCode": 62,
-  "versionName": "1.61",
+  "versionCode": 63,
+  "versionName": "1.62",
   "apkUrl": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/app-release.apk",
-  "apkSha256": "379250d2c0824ef18eaa8cac8910a00bd2d8158f7b671d206482c1bbf4e29a32",
-  "releaseNotes": "• Event Detail & Navigation: Updated EventPoster, EventDetailLayout, EventDetailScreen, and AppNavHost transitions\n• Production Release Build: R8-optimized 11.5MB release APK\n• In-App Delta Updater: Fast ~3.5MB binary delta update via rw_delta",
+  "apkSha256": "ae74b706d2668a68c0e931ecf1037e7d686f9fd807c06768a8d86717abfbad40",
+  "releaseNotes": "• Push Notifications & Inbox Sync: Server-synced notification inbox, deep linking, quiet hours, and campaign preferences\n• Notification Open Tracking & Controls: In-app delivery open reporting and granular opt-out toggles in Profile Settings\n• In-App Delta Updater: Fast ~3.7MB binary delta update via rw_delta",
   "patches": [
+    {
+      "fromSha256": "379250d2c0824ef18eaa8cac8910a00bd2d8158f7b671d206482c1bbf4e29a32",
+      "toSha256": "ae74b706d2668a68c0e931ecf1037e7d686f9fd807c06768a8d86717abfbad40",
+      "sha256": "938fadca705721841f3dab397f5be5bfbf8060260c39cf15745ceab5e5d03094",
+      "size": 3689557,
+      "url": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/patches/update_62_to_63.patch"
+    },
     {
       "fromSha256": "8519d1ba3e682addeb7e00d62fe624b406eef0aeea09e1d601544ab535f62a8e",
       "toSha256": "379250d2c0824ef18eaa8cac8910a00bd2d8158f7b671d206482c1bbf4e29a32",
