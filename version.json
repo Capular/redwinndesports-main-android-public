@@ -1,10 +1,17 @@
 {
-  "versionCode": 64,
-  "versionName": "1.63",
+  "versionCode": 65,
+  "versionName": "1.64",
   "apkUrl": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/app-release.apk",
-  "apkSha256": "040929906821091d59fc52b247939d0eb3c5339c94581a6287a09cc7c4b63579",
-  "releaseNotes": "• Custom Branded Loader & WindSpinner: New cold-start BrandLoaderOverlay and custom WindSpinner loading indicators across screens\n• Adaptive 120Hz Refresh Rate: High-frame-rate boost during scrolling and tab transitions\n• In-App Delta Updater: Fast ~3.7MB binary delta update via rw_delta",
+  "apkSha256": "2fbd34cb0d254c8332b519d8aa2579ac38fd692f783fa0a0fc266f213da34188",
+  "releaseNotes": "• Account Switch & Auth Isolation Fix: Resolved user mismatch errors when creating teams or switching accounts\n• Notification Account Scoping: Cleared stale inbox, ETag sync, HTTP cache, and tray notifications on logout and account switch\n• In-App Delta Updater: Fast ~3.7MB binary delta update via rw_delta",
   "patches": [
+    {
+      "fromSha256": "040929906821091d59fc52b247939d0eb3c5339c94581a6287a09cc7c4b63579",
+      "toSha256": "2fbd34cb0d254c8332b519d8aa2579ac38fd692f783fa0a0fc266f213da34188",
+      "sha256": "4dbc826158c5660f286ca8964315c68a7b20ac743a82993882df4897a4103f2f",
+      "size": 3704701,
+      "url": "https://raw.githubusercontent.com/Capular/redwinndesports-main-android-public/main/patches/update_64_to_65.patch"
+    },
     {
       "fromSha256": "ae74b706d2668a68c0e931ecf1037e7d686f9fd807c06768a8d86717abfbad40",
       "toSha256": "040929906821091d59fc52b247939d0eb3c5339c94581a6287a09cc7c4b63579",
